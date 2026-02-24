@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=CensusProcessor
+comment0.text=\n\ Write\ a\ description\ of\ class\ CensusProcessor\ here.\n\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=csvData
+comment1.target=Student[]\ parseCSV(java.lang.String[])
+comment2.params=cit
+comment2.target=boolean\ isValidCitizenship(java.lang.String)
+comment3.params=students
+comment3.target=int\ CountValid(Student[])
+comment4.params=students\ school
+comment4.target=Student[]\ findBySchool(Student[],\ java.lang.String)
+comment5.params=students\ grade
+comment5.target=int\ countByGrade(Student[],\ int)
+comment6.params=students
+comment6.target=double\ averageAge(Student[])
+comment7.params=students
+comment7.target=java.lang.String\ findLongestName(Student[])
+comment8.params=students\ school
+comment8.target=int\ CountStudents(Student[],\ java.lang.String)
+comment9.params=students
+comment9.target=java.lang.String\ generateCensusReport(Student[])
+numComments=10
